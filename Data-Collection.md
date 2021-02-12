@@ -1,4 +1,4 @@
-## Window, Lock, and Door Capture - Instructions:
+# Window, Lock, and Door Capture - Instructions:
 ### Window and Sunroof pattern:
 ```
     5. Sunroof
