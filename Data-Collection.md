@@ -75,7 +75,7 @@ This option allows us to develop and test the supporting openpilot fork by simul
 1. Allow the drive to fully upload on WiFi.
 2. Head to [my.comma.ai/useradmin](my.comma.ai/useradmin) and click on your dongle ID at the first page. From there, find the route where you did the data collection and click on it.<br>
 ![route list](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_routelist.png)
-3. At top of the page, you'll see a `make public` button. This will make the route available for public download (see the privacy notice below). I will use download and use the route to develop bodyharness features.<br>
+3. At top of the page, you'll see a `make public` button. This will make the route available for public download (see the privacy notice below). We will download and use the route to develop bodyharness features.<br>
 ![useradmin make public](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_makepublic.png)<br>
 Confirm your choice to make the route public<br>
 ![useradmin make public](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_makepublic_confirm.png)<br>
