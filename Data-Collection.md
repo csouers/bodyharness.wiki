@@ -62,14 +62,16 @@
 
 # How to submit your data
 
-We'll happily receive your data in two different ways.
+We would like to receive your data in two different ways.
 ### A. Cabana 
+This option allows us to find new signals in a timed manner with the corresponding video and CAN bus data.
 1. Allow the drive to fully upload on WiFi.
 2. To get us the proper link, open cabana and click the copy share link button in the top left of the page.
 ![cabana - copy share link](https://github.com/csouers/bodyharness/blob/master/docs/images/cabana_copysharelink.png)
 3. PM it to `csouers` on the [Discord](http://discord.autofocuser.com) along with the year, make, and model of your vehicle.
 
 ### B. Openpilot route
+This option allows us to develop and test the supporting openpilot fork by simulating your exact vehicle.
 1. Allow the drive to fully upload on WiFi.
 2. Head to [my.comma.ai/useradmin](my.comma.ai/useradmin) and click on your dongle ID at the first page. From there, find the route where you did the data collection and click on it.<br>
 ![route list](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_routelist.png)
