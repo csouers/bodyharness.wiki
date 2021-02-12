@@ -64,11 +64,23 @@
 
 We'll happily receive your data in two different ways.
 ### A. Cabana 
-1. To get us the proper link, open cabana and click the copy share link button in the top left of the page.
+1. Allow the drive to fully upload on WiFi.
+2. To get us the proper link, open cabana and click the copy share link button in the top left of the page.
 ![cabana - copy share link](https://github.com/csouers/bodyharness/blob/master/docs/images/cabana_copysharelink.png)
-2. PM it to `csouers` on the [Discord](http://discord.autofocuser.com) along with the year, make, and model of your vehicle.
+3. PM it to `csouers` on the [Discord](http://discord.autofocuser.com) along with the year, make, and model of your vehicle.
 
 ### B. Openpilot route
+1. Allow the drive to fully upload on WiFi.
+2. Head to [my.comma.ai/useradmin](my.comma.ai/useradmin) and click on your dongle ID at the first page. From there, find the route where you did the data collection and click on it.<br>
+![route list](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_routelist.png)
+3. At top of the page, you'll see a `make public` button. This will make the route available for public download (see the privacy notice below). I will use download and use the route to develop bodyharness features.<br>
+![useradmin make public](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_makepublic.png)<br>
+Confirm your choice to make the route public<br>
+![useradmin make public](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_makepublic_confirm.png)<br>
+**Note: The `make public` process can take some time to complete successfully. Do not close the page until you get the following confirmation.<br>**
+![useradmin make public](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_makepublic_successful.png)<br>
+4. PM the full route ID (including the dongle ID) to `csouers` on the [Discord](http://discord.autofocuser.com) along with the year, make, and model of your vehicle.<br>
+![useradmin route id](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_routeid.png)<br>
 
 
 Note: Providing us with your data means that we can store it indefinitely and use it for any purpose, not limited to applications related to the bodyharness project. Your data will never be sold or given to another party, without your prior express written consent. Requests for deletion of your stored data can be sent to support@autofocuser.com by including your device's dongle ID in the subject line. Data logs may include GPS location data, so if that is of concern to you, move to a public location prior to beginning the data collection process.
