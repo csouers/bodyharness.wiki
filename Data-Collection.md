@@ -57,3 +57,18 @@
     d. Pause for 1 second once again. 
     e. Repeat steps A-D 3 times and then move on to the next door in the order as shown above.
 ```
+
+***
+
+# How to submit your data
+
+We'll happily receive your data in two different ways.
+### A. Cabana 
+1. To get us the proper link, open cabana and click the copy share link button in the top left of the page.
+![cabana - copy share link](https://github.com/csouers/bodyharness/blob/master/docs/images/cabana_copysharelink.png)
+2. PM it to `csouers` on the [Discord](http://discord.autofocuser.com) along with the year, make, and model of your vehicle.
+
+### B. Openpilot route
+
+
+Note: Providing us with your data means that we can store it indefinitely and use it for any purpose, not limited to applications related to the bodyharness project. Your data will never be sold or given to another party, without your prior express written consent. Requests for deletion of your stored data can be sent to support@autofocuser.com by including your device's dongle ID in the subject line. Data logs may include GPS location data, so if that is of concern to you, move to a public location prior to beginning the data collection process.
