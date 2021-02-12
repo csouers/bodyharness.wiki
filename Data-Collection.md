@@ -68,7 +68,7 @@ This option allows us to find new signals in a timed manner with the correspondi
 1. Allow the drive to fully upload on WiFi.
 2. To get us the proper link, open cabana and click the copy share link button in the top left of the page.
 ![cabana - copy share link](https://github.com/csouers/bodyharness/blob/master/docs/images/cabana_copysharelink.png)
-3. PM it to `csouers` on the [Discord](http://discord.autofocuser.com) along with the year, make, and model of your vehicle.
+3. PM it to `csouers` on the [Discord](http://discord.autofocuser.com) (or email it to support@autofocuser.com) along with the year, make, and model of your vehicle.
 
 ### B. Openpilot route
 This option allows us to develop and test the supporting openpilot fork by simulating your exact vehicle.
@@ -81,7 +81,7 @@ Confirm your choice to make the route public<br>
 ![useradmin make public](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_makepublic_confirm.png)<br>
 **Note: The `make public` process can take some time to complete successfully. Do not close the page until you get the following confirmation.<br>**
 ![useradmin make public](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_makepublic_successful.png)<br>
-4. PM the full route ID (including the dongle ID) to `csouers` on the [Discord](http://discord.autofocuser.com) along with the year, make, and model of your vehicle.<br>
+4. PM the full route ID (including the dongle ID) to `csouers` on the [Discord](http://discord.autofocuser.com) (or email it to support@autofocuser.com) along with the year, make, and model of your vehicle.<br>
 ![useradmin route id](https://github.com/csouers/bodyharness/blob/master/docs/images/useradmin_routeid.png)<br>
 
 
