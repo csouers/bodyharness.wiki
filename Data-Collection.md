@@ -29,7 +29,7 @@
     c. Unlock all doors
     d. Pause for 1 second once again.
     e. Repeat steps A-D 3 times.
-    f. Lock and unlock each door individually pausing for 1 second between each lock and unlock action.
+    f. Lock and unlock each door individually (via each manual control) pausing for 1 second between each lock and unlock action.
     g. Repeat step F 3 times for each door in the order as shown above.
 ```
 6. Windows: 
