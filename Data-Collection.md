@@ -66,7 +66,7 @@ We would like to receive your data in two different ways.
 ### A. Cabana 
 This option allows us to find new signals in a timed manner with the corresponding video and CAN bus data.
 1. Allow the drive to fully upload on WiFi.
-2. To get us the proper link, open cabana and click the copy share link button in the top left of the page.
+2. To get us the proper link, visit my.comma.ai and open the route that you've allowed to upload on WiFi. Scroll to the bottom and click on "View CAN Data in cabana". Next, click the copy share link button in the top left of the page.
 ![cabana - copy share link](https://github.com/csouers/bodyharness/blob/master/docs/images/cabana_copysharelink.png)
 3. PM it to `csouers` on the [Discord](http://discord.autofocuser.com) (or email it to support@autofocuser.com) along with the year, make, and model of your vehicle.
 
